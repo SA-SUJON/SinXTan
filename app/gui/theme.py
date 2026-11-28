@@ -220,6 +220,24 @@ QLabel#specValue {
     font-size: 11px;
     font-weight: 600;
 }
+QLabel#developerMonogram {
+    background-color: #EEF1FF;
+    border: 1px solid #DFE5FA;
+    border-radius: 29px;
+    color: #435FE0;
+    font-size: 17px;
+    font-weight: 800;
+}
+QLabel#developerName {
+    color: #273349;
+    font-size: 16px;
+    font-weight: 700;
+}
+QLabel#developerRole {
+    color: #566DD5;
+    font-size: 11px;
+    font-weight: 700;
+}
 QLabel#formLabel {
     color: #566477;
     font-size: 11px;

@@ -18,6 +18,7 @@ from PySide6.QtGui import QFont, QIcon
 from PySide6.QtWidgets import QApplication
 
 from app.gui.main_window import MainWindow
+from app.version import APP_VERSION
 
 
 def main() -> int:
@@ -26,7 +27,7 @@ def main() -> int:
     app.setApplicationName("SinXTan")
     app.setApplicationDisplayName("SinXTan")
     app.setOrganizationName("SinXTan")
-    app.setApplicationVersion("1.0.0")
+    app.setApplicationVersion(APP_VERSION)
     app.setWindowIcon(QIcon(str(project_root / "assets" / "icons" / "icon.png")))
 
     # Set default clean modern font

@@ -17,6 +17,8 @@ SinXTan is a Windows desktop app that encrypts files and embeds the encrypted co
 - Embed encrypted data using a keyed least-significant-bit (LSB) permutation.
 - Extract containers and verify authentication and per-file SHA-256 checksums before saving recovered files.
 - Use a desktop interface with drag-and-drop file selection and adjustable embedding depth.
+- View the project maintainer and official GitHub links from Developer Info.
+- Check GitHub for stable releases at startup, every six hours while running, or on demand. Windows release builds verify the published SHA-256 digest before offering to replace and restart the app.
 
 ## Supported carrier images
 
@@ -26,7 +28,7 @@ LSB steganography is not guaranteed to be undetectable. Statistical steganalysis
 
 ## Download
 
-Download **SinXTan v1.0.0** from the [GitHub Releases](https://github.com/SA-SUJON/SinXTan/releases/latest) page. The Windows x64 release includes a standalone executable and does not require a separate Python installation.
+Download the latest stable build from the [GitHub Releases](https://github.com/SA-SUJON/SinXTan/releases/latest) page. The Windows x64 release includes a standalone executable and does not require a separate Python installation.
 
 ## Run from source
 
@@ -48,6 +50,10 @@ From the project directory, build with the included PyInstaller spec. It embeds 
 ```
 
 The executable is written to `dist/SinXTan.exe`.
+
+### Releasing updates
+
+Publish stable releases with a tag such as `v1.0.1` and attach a Windows executable named `SinXTan-1.0.1-windows-x64.exe`. GitHub's release asset SHA-256 digest is used to verify automatic downloads. Update `APP_VERSION` in `app/version.py` before building each release. Source runs open the release page instead of replacing source files.
 
 ## Run the test suite
 
